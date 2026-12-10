@@ -1,7 +1,7 @@
 export default function SiteFooter() {
   return (
     <footer className="site-footer">
-      <div className="container grid cols-3">
+      <div className="container grid cols-2">
         <div className="stack">
           <strong>Банкетам.Нет</strong>
         </div>
