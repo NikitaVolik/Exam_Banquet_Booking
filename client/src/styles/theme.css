@@ -59,6 +59,14 @@ main.container.page { flex: 1; }
 .hero-content { align-self: center; padding: 32px; max-width: 620px; color: white; text-shadow: 0 2px 4px #000; }
 .hero-content h1 { color: white; }
 .hero-content .btn { align-self: flex-start; }
+.sort-direction {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px; padding: 8px; border: 0;
+  background: transparent; color: var(--color-primary); cursor: pointer;
+  font: inherit;
+}
+.ladder { fill: none; stroke: currentColor; stroke-width: 2; }
+.ladder.ascending { transform: rotate(180deg); }
 .site-footer {
   margin-top: 32px;
   padding: 28px 0;
@@ -68,6 +76,15 @@ main.container.page { flex: 1; }
 }
 .site-footer .stack { gap: 8px; }
 .site-footer a { text-decoration: underline; }
+.status-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.status-option {
+  font: inherit; min-height: 44px; padding: 8px 12px;
+  border: 1px solid var(--color-border); border-radius: 24px;
+  background: transparent; color: var(--color-text); cursor: pointer;
+}
+.status-option:disabled { cursor: default; }
+.status-option[aria-pressed="true"] { background: #FFDAB9; opacity: 1; }
+.status-option:not(:disabled):hover { background: var(--color-secondary); }
 .slider-image {
   display: block;
   width: 100%;
